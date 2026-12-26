@@ -13,6 +13,8 @@ See who doesn't follow you back on Instagram, and unfollow the accounts you choo
 | Shows who doesn't follow back | Yes | Yes |
 | Unfollows for you | No, it links to each profile | Yes |
 
+**Open the website:** https://abdallah-scout.github.io/tidy-follow/
+
 Neither one asks for your password, and neither one sends your data anywhere. There is no server.
 
 ## Install the extension
