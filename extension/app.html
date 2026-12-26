@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>TidyFollow</title><link rel="stylesheet" href="app.css"></head>
+<body><main>
+<header><h1>TidyFollow</h1><p id="who" class="muted">Not connected</p></header>
+<p class="warn">Automated unfollowing is against Instagram's terms and can get your account limited or blocked. No speed is guaranteed to be safe. Use it at your own risk.</p>
+<section aria-live="polite"><div class="row"><strong id="phase">Idle</strong><span id="note" class="muted"></span></div>
+<dl><div><dt>Today</dt><dd id="today">0</dd></div><div><dt>Total</dt><dd id="total">0</dd></div><div><dt>Left</dt><dd id="left">0</dd></div></dl>
+<div class="row"><button id="scan">Scan my account</button><button id="resume" hidden>Resume</button><button id="stop" hidden>Pause</button><button id="csv" class="plain">Download log (CSV)</button></div><p id="msg" class="error" role="alert"></p></section>
+<section><h2>Who to unfollow</h2><form id="cfg">
+<label>List <select name="mode"><option value="nonfollowers">People who don't follow me back</option><option value="everyone">Everyone I follow</option></select></label>
+<label class="check"><input type="checkbox" name="skipVerified"> Keep verified accounts</label>
+<label class="check"><input type="checkbox" name="skipPrivate"> Keep private accounts</label>
+<label>Always keep these usernames <textarea name="keep" rows="3" placeholder="one per line"></textarea></label>
+<label>Keep names that contain <textarea name="keywords" rows="3" placeholder="restaurant&#10;hotel&#10;photo"></textarea></label>
+<div class="grid"><label>Unfollows per day <input type="number" name="dailyLimit" min="1" max="500"></label><label>Shortest pause (seconds) <input type="number" name="minSec" min="30" max="600"></label><label>Longest pause (seconds) <input type="number" name="maxSec" min="30" max="900"></label></div>
+<label class="check"><input type="checkbox" name="keepAwake"> Keep the computer awake while it runs</label>
+<button class="plain">Save settings</button></form></section>
+<section><h2>Preview</h2><p id="count" class="muted">Scan first. Nothing is unfollowed until you press Start.</p>
+<input id="search" type="search" placeholder="Search a name" aria-label="Search a name"><ul id="list"></ul>
+<button id="start" disabled>Start</button></section>
+</main><script src="select.js"></script><script src="app.js"></script></body></html>

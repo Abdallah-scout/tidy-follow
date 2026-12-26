@@ -1,0 +1,8 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>TidyFollow: who doesn't follow you back</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'"><link rel="stylesheet" href="app.css"></head>
+<body><main><header><h1>Who doesn't follow you back</h1><p class="muted">Works on phones and computers. No login. Your file is read on this device and is never uploaded.</p></header>
+<section><h2>1. Get your file from Instagram</h2><p>In Instagram, open Accounts Center, then <strong>Your information and permissions</strong>, then <strong>Export your information</strong>. Choose <strong>Followers and following</strong>, <strong>All time</strong> and <strong>JSON</strong>. Instagram emails you when it is ready.</p></section>
+<section><h2>2. Open it here</h2><label>ZIP or JSON files <input id="file" type="file" multiple accept=".zip,.json"></label><p id="msg" class="error" role="alert"></p></section>
+<section id="out" hidden><h2>3. Your list</h2><p id="sum" aria-live="polite"></p><p class="muted">Tap a name to open the profile. For automatic unfollowing, use the browser extension on a computer.</p><input id="search" type="search" placeholder="Search a name" aria-label="Search a name"><ul id="list"></ul><button id="csv">Download list (CSV)</button></section>
+</main><script src="parse.js"></script><script src="app.js"></script></body></html>

@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "TidyFollow",
+  "version": "0.1.0",
+  "description": "See who doesn't follow you back on Instagram and unfollow the accounts you choose, at a slow pace. Everything stays in your browser.",
+  "minimum_chrome_version": "120",
+  "permissions": ["scripting", "alarms", "storage", "unlimitedStorage", "power"],
+  "host_permissions": ["https://www.instagram.com/*"],
+  "background": { "service_worker": "background.js" },
+  "action": { "default_title": "TidyFollow" }
+}
